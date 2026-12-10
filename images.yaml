@@ -96,3 +96,5 @@ images:
 
   # 通过 channel 聊天解决问题, 看板
   - source: mattermost/mattermost-team-edition:release-11.6
+  - source: node:20-bookworm-slim
+  - source: debian:bookworm-slim

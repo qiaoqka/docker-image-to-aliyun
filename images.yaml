@@ -101,3 +101,4 @@ images:
   - source: mattermost/mattermost-team-edition:release-11.6
   - source: node:20-bookworm-slim
   - source: debian:bookworm-slim
+  - source: maven:3.8.6-eclipse-temurin-8

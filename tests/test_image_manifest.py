@@ -38,7 +38,7 @@ from scripts.image_manifest import (  # noqa: E402  # pyright: ignore[reportMiss
 
 MODULE_PATH = REPO_ROOT / "scripts" / "image_manifest.py"
 REAL_MANIFEST = REPO_ROOT / "images.yaml"
-REAL_MANIFEST_ENTRY_COUNT = 43
+REAL_MANIFEST_ENTRY_COUNT = 44
 
 
 def _write_manifest(tmp_path: Path, body: str) -> Path:
@@ -535,7 +535,8 @@ def test_cli_only_limits_output_to_requested_image() -> None:
     result = _run_cli(REAL_MANIFEST, "--only", "python:3.11.9-slim-bookworm")
     assert result.returncode == 0, result.stderr
     assert result.stdout.splitlines() == [
-        "python:3.11.9-slim-bookworm\tlinux/amd64\tpython:3.11.9-slim-bookworm\t-"
+        "python:3.11.9-slim-bookworm\tlinux/amd64\tpython:3.11.9-slim-bookworm\t-",
+        "python:3.11.9-slim-bookworm\tlinux/arm64\tpython:3.11.9-slim-bookworm-linux-arm64\t-",
     ]
 
 

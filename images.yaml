@@ -50,6 +50,9 @@ images:
   - source: python:3.11-slim-bookworm
     platform: [linux/arm/v7]
   - source: python:3.11.9-slim-bookworm
+  # 树莓派（arm64）构建 eis 算法服务环境镜像用；amd64 条目保留省略 platform，阿里云 tag 不带后缀。
+  - source: python:3.11.9-slim-bookworm
+    platform: [linux/arm64]
   - source: nginx:1.25.5
 
   # node.js

@@ -102,3 +102,4 @@ images:
   - source: node:20-bookworm-slim
   - source: debian:bookworm-slim
   - source: maven:3.8.6-eclipse-temurin-8
+  - source: maven:3.9.16-eclipse-temurin-8

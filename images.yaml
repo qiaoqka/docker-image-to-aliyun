@@ -103,3 +103,4 @@ images:
   - source: debian:bookworm-slim
   - source: maven:3.8.6-eclipse-temurin-8
   - source: maven:3.9.16-eclipse-temurin-8
+  - source: gitea/runner:6.2.0-dind
